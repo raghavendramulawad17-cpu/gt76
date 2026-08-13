@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Admission Portal 2026-2027</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <!-- College Header Section -->
+    <header class="college-header">
+      <div class="logo-container">
+        <!-- SVG Placeholder for College Crest/Logo -->
+        <svg class="college-logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+          <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+        </svg>
+      </div>
+      <div class="header-text">
+        <h1>Apex Institute of Science & Technology</h1>
+        <p>Affiliated to National University | Re-accredited with 'A+' Grade</p>
+        <h2>Online Admission Form 2026-2027</h2>
+      </div>
+    </header>
+
+    <!-- Progress Indicator / Stepper -->
+    <div class="stepper">
+      <div class="step active" data-step="1">
+        <div class="step-number">1</div>
+        <div class="step-label">Personal Info</div>
+      </div>
+      <div class="step-line"></div>
+      <div class="step" data-step="2">
+        <div class="step-number">2</div>
+        <div class="step-label">Contact Info</div>
+      </div>
+      <div class="step-line"></div>
+      <div class="step" data-step="3">
+        <div class="step-number">3</div>
+        <div class="step-label">Academic Info</div>
+      </div>
+      <div class="step-line"></div>
+      <div class="step" data-step="4">
+        <div class="step-number">4</div>
+        <div class="step-label">Documents</div>
+      </div>
+    </div>
+
+    <!-- Main Admission Form Container -->
+    <div class="form-card">
+      <form id="admissionForm" novalidate>
+
+        <!-- STEP 1: Personal Details -->
+        <div class="form-step active" id="step-1">
+          <h3 class="section-title">Personal Details</h3>
+          
+          <div class="form-grid">
+            <div class="form-group full-width">
+              <label for="fullName">Full Name <span class="required">*</span></label>
+              <input type="text" id="fullName" placeholder="e.g. Rahul Sharma" autocomplete="name">
+              <span class="error-msg"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="dob">Date of Birth <span class="required">*</span></label>
+              <input type="date" id="dob">
+              <span class="error-msg"></span>
+            </div>
+
+            <div class="form-group">
+              <label>Gender <span class="required">*</span></label>
+              <div class="radio-group">
+                <label class="radio-label">
+                  <input type="radio" name="gender" value="Male"> Male
+                </label>
+                <label class="radio-label">
+                  <input type="radio" name="gender" value="Female"> Female
+                </label>
+                <label class="radio-label">
+                  <input type="radio" name="gender" value="Other"> Other
+                </label>
+              </div>
+              <span class="error-msg" id="genderError"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="fatherName">Father's Name <span class="required">*</span></label>
+              <input type="text" id="fatherName" placeholder="e.g. Suresh Sharma">
+              <span class="error-msg"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="motherName">Mother's Name <span class="required">*</span></label>
+              <input type="text" id="motherName" placeholder="e.g. Sunita Sharma">
+              <span class="error-msg"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="category">Category <span class="required">*</span></label>
+              <select id="category">
+                <option value="">-- Select Category --</option>
+                <option value="General">General</option>
+                <option value="OBC">OBC</option>
+                <option value="SC">SC</option>
+                <option value="ST">ST</option>
+                <option value="EWS">EWS</option>
+              </select>
+              <span class="error-msg"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="nationality">Nationality <span class="required">*</span></label>
+              <select id="nationality">
+                <option value="">-- Select Nationality --</option>
+                <option value="Indian">Indian</option>
+                <option value="NRI">NRI</option>
+                <option value="Other">Other</option>
+              </select>
+              <span class="error-msg"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- STEP 2: Contact Details -->
+        <div class="form-step" id="step-2">
+          <h3 class="section-title">Contact Information</h3>
+          
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="email">Email Address <span class="required">*</span></label>
+              <input type="email" id="email" placeholder="example@domain.com" autocomplete="email">
+              <span class="error-msg"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number (10 digits) <span class="required">*</span></label>
+              <input type="tel" id="phone" placeholder="9876543210" maxlength="10">
+              <span class="error-msg"></span>
+            </div>
+
+            <div class="form-group full-width">
+              <label for="address">Address <span class="required">*</span></label>
+              <textarea id="address" rows="3" placeholder="Enter house no., street, landmark"></textarea>
+              <span class="error-msg"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="city">City <span class="required">*</span></label>
+              <input type="text" id="city" placeholder="e.g. Mumbai">
+              <span class="error-msg"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="state">State <span class="required">*</span></label>
+              <select id="state">
+                <option value="">-- Select State --</option>
+                <option value="Maharashtra">Maharashtra</option>
+                <option value="Delhi">Delhi</option>
+                <option value="Karnataka">Karnataka</option>
+                <option value="Tamil Nadu">Tamil Nadu</option>
+                <option value="Uttar Pradesh">Uttar Pradesh</option>
+                <option value="Gujarat">Gujarat</option>
+                <option value="West Bengal">West Bengal</option>
+                <option value="Other">Other</option>
+              </select>
+              <span class="error-msg"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="pinCode">PIN Code <span class="required">*</span></label>
+              <input type="text" id="pinCode" placeholder="6-digit PIN code" maxlength="6">
+              <span class="error-msg"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- STEP 3: Academic Details & Course Selection -->
+        <div class="form-step" id="step-3">
+          <h3 class="section-title">Academic Details & Course Selection</h3>
+          
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="tenthMarks">10th Percentage (%) <span class="required">*</span></label>
+              <input type="number" id="tenthMarks" placeholder="e.g. 85.5" step="0.01" min="0" max="100">
+              <span class="error-msg"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="twelfthMarks">12th Percentage (%) <span class="required">*</span></label>
+              <input type="number" id="twelfthMarks" placeholder="e.g. 88.0" step="0.01" min="0" max="100">
+              <span class="error-msg"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="prevQual">Previous Qualification <span class="required">*</span></label>
+              <select id="prevQual">
+                <option value="">-- Select Qualification --</option>
+                <option value="12th / High School">12th / High School</option>
+                <option value="Diploma">Diploma</option>
+                <option value="Bachelor Degree">Bachelor Degree</option>
+              </select>
+              <span class="error-msg"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="passingYear">Passing Year <span class="required">*</span></label>
+              <select id="passingYear">
+                <option value="">-- Select Year --</option>
+                <option value="2026">2026</option>
+                <option value="2025">2025</option>
+                <option value="2024">2024</option>
+                <option value="2023">2023</option>
+              </select>
+              <span class="error-msg"></span>
+            </div>
+
+            <div class="form-group full-width">
+              <label for="course">Course Applied For <span class="required">*</span></label>
+              <select id="course">
+                <option value="">-- Select Course --</option>
+                <option value="BCA">BCA (Bachelor of Computer Applications)</option>
+                <option value="BBA">BBA (Bachelor of Business Administration)</option>
+                <option value="B.Com">B.Com (Bachelor of Commerce)</option>
+                <option value="B.Sc">B.Sc (Bachelor of Science)</option>
+                <option value="BA">BA (Bachelor of Arts)</option>
+                <option value="B.Tech">B.Tech (Bachelor of Technology)</option>
+                <option value="MBA">MBA (Master of Business Administration)</option>
+                <option value="MCA">MCA (Master of Computer Applications)</option>
+              </select>
+              <span class="error-msg"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- STEP 4: Document Uploads & Declaration -->
+        <div class="form-step" id="step-4">
+          <h3 class="section-title">Upload Documents & Declaration</h3>
+          
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="photo">Passport-size Photo <span class="required">*</span></label>
+              <input type="file" id="photo" accept=".jpg,.jpeg,.png">
+              <small class="file-hint">Formats: JPG, PNG | Max: 2MB</small>
+              <span class="error-msg"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="marksheet">12th Marksheet / Transcript <span class="required">*</span></label>
+              <input type="file" id="marksheet" accept=".jpg,.jpeg,.png,.pdf">
+              <small class="file-hint">Formats: JPG, PNG, PDF | Max: 5MB</small>
+              <span class="error-msg"></span>
+            </div>
+
+            <div class="form-group full-width">
+              <label for="idProof">ID Proof (Aadhaar / Passport / Voter ID) <span class="required">*</span></label>
+              <input type="file" id="idProof" accept=".jpg,.jpeg,.png,.pdf">
+              <small class="file-hint">Formats: JPG, PNG, PDF | Max: 5MB</small>
+              <span class="error-msg"></span>
+            </div>
+
+            <div class="form-group full-width declaration-box">
+              <label class="checkbox-container">
+                <input type="checkbox" id="declaration">
+                <span class="checkmark"></span>
+                <span class="declaration-text">
+                  I hereby declare that all the information provided above is true and accurate to the best of my knowledge. I understand that any false information may lead to rejection of my application.
+                </span>
+              </label>
+              <span class="error-msg" id="declarationError"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Navigation Action Buttons -->
+        <div class="form-navigation">
+          <button type="button" id="prevBtn" class="btn btn-secondary" style="display: none;">Previous</button>
+          <div class="right-buttons">
+            <button type="button" id="resetBtn" class="btn btn-outline">Reset</button>
+            <button type="button" id="nextBtn" class="btn btn-primary">Next</button>
+            <button type="submit" id="submitBtn" class="btn btn-success" style="display: none;">Submit Application</button>
+          </div>
+        </div>
+
+      </form>
+
+      <!-- Success Confirmation Card (Hidden by default) -->
+      <div id="successCard" class="success-card" style="display: none;">
+        <div class="success-icon">✓</div>
+        <h2>Application Submitted Successfully!</h2>
+        <p>Thank you for applying to Apex Institute. Your application has been received.</p>
+        
+        <div class="application-summary">
+          <div class="summary-item">
+            <span>Application No:</span>
+            <strong id="displayAppNumber">--</strong>
+          </div>
+          <div class="summary-item">
+            <span>Applicant Name:</span>
+            <strong id="displayName">--</strong>
+          </div>
+          <div class="summary-item">
+            <span>Course Selected:</span>
+            <strong id="displayCourse">--</strong>
+          </div>
+          <div class="summary-item">
+            <span>Date of Submission:</span>
+            <strong id="displayDate">--</strong>
+          </div>
+        </div>
+
+        <button type="button" id="newAppBtn" class="btn btn-primary">Submit Another Application</button>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
